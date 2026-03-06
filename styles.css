@@ -1,0 +1,22 @@
+ul,ol{
+    background-color: brown;
+    width: 20%;
+    display: inline-block;
+    margin: 30px;
+    border: 2px solid red;
+    border-radius: 20px;
+    padding: 20px;
+    
+}
+li{
+     background-color: brown;
+    width: 30%;
+    display: inline-block;
+    margin: 30px;
+    border: 2px solid red;
+    border-radius: 20px;
+}
+li:hover{
+    background-color: yellow;
+    color: white;
+}
