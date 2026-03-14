@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>GRID.html</title>
+        <style>
+            .parent{
+                height: 100vh;
+                text-align:center;
+                color:orange;
+                display: grid;
+                grid-template-columns: 15% 70% 15%;
+                grid-template-rows: 10% 80% 10%;
+                gap:2%
+                
+            }
+            .header{
+                background-color: red;
+                grid-column: 1/4;
+                grid-row: 1/4;
+
+            }
+            .left{
+                background-color: green;
+                grid-column: 1/2;
+                grid-row: 2/3;
+            }
+            .content{
+                background-color: yellow;
+                grid-column: 2/3;
+                grid-row: 2/3;
+
+
+            }
+            .right{
+                background-color: black;
+                grid-column: 3/4;
+                grid-row: 2/3;
+
+            }
+            .footer{
+                background-color: blue;
+                grid-column: 1/4;
+                grid-row: 3/4;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <div class="parent">
+            <div class="header">HEADER</div>
+            <div class="left">left</div>
+            <div class="content">content</div>
+            <div class="right">Right</div>
+            <div class="footer">Footer</div>
+
+        </div>
+    </body>
+</html>

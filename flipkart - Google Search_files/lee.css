@@ -1,0 +1,52 @@
+.menu:hover{
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    border: 2px solidblack;
+    margin: 10px;
+    gap: 10px;
+    
+}
+
+
+.items{
+    display: flex;
+    height: 70%;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid red;
+    
+}
+.pizza{
+    border: 2px;
+    padding: 20px;
+    text-align: center;
+    padding: 20px;
+}
+.burger{
+     border: 2px;
+    padding: 20px;
+    text-align: center;
+    padding: 20px;
+}
+.momos{
+     border: 2px;
+    padding: 20px;
+    text-align: center;
+    padding: 20px;
+}
+.sandwhich{
+     border: 2px;
+    padding: 20px;
+    text-align: center;
+    padding: 20px;
+}
+.milkshake{
+     border: 2px;
+    padding: 20px;
+    text-align: center;
+    padding: 20px;
+
+}
+
