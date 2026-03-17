@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>js basics</title>
+    </head>
+    <body>
+        <script>
+            document.write("wel come to js!!!","<br>");
+            console.log("Debugging soon");
+            console.table([10,20,30,40,50]);
+
+            document.write(10 + 10, "<br>");
+            document.write(10 + + "10","<br>");
+            document.write(10 - "10","<br>");
+            document.write(10 * "10", "<br>");
+            document.write(10 /"10","<br>");
+            
+            document.write(1+true,"<br>");
+            document.write(1+true+true+true+false,"<br>");
+            document.write(1+"true","<br>");
+
+            document.write(10 =="10","<br>");
+            document.write(10 ==="10","<br>");
+            document.write(1=="one","<br>");
+            document.write(1==="one","<br>");
+
+            /* 
+            what are the difference between == and===?
+                    ==                ===
+               ********************************************************************************** 
+               1) compares left operand             1) compares left operand value with
+                value with with right operand           data type with to right operand value
+                value                                       with data types
+
+                                                          
+             2) ignores data types                   2) consider datatypes
+             ********************************************************************************************
+            */
+           document.write(10>9>8,"<br>")
+           document.write(1<2<3,"<br>")
+           document.write(10+5/10-5,"<br>")
+           //BODMAS
+           //B-Brackets
+           //0- of
+           //D- division
+           //M-multipication
+           //A-addition
+           //s-subtraction
+           document.write((10+5)/(10-5),"<br>")
+
+           //trenary operator
+           //condition ? block1:block2
+           true ? document.write("frontend","<br>"):document.write("backend","<br>");
+           !true ? document.write("frontend","<br>"):document.write("backend","<br>");
+           false ? document.write("frontend","<br>"):document.write("backend","<br>");
+           ! false ? document.write("frontend","<br>"):document.write("backend","<br>");
+           10>9>8 ? document.write("frontend","<br>"):document.write("backend","<br>");
+           !(10>9>8) ? document.write("frontend","<br>"):document.write("backend","<br>");
+
+
+
+        </script>
+    </body>
+</html>
